@@ -1,2 +1,1 @@
-# studia
-strona na studia
+# Stronka na studia
