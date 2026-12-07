@@ -2,8 +2,8 @@
 
 <a href="https://xkvbx.github.io/studia/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ascii.rest/banner/socials%20site.dark.svg?color=3fb950,22d3ee,ab7df8&speed=fast&font=mixed&tagline=%28click%29">
-    <img alt="socials site: (click)" src="https://ascii.rest/banner/socials%20site.svg?color=3fb950,22d3ee,ab7df8&speed=fast&font=mixed&tagline=%28click%29">
+    <source media="(prefers-color-scheme: dark)" srcset="https://ascii.rest/banner/socials%20site.dark.svg?color=f97316,f778ba&speed=fast&font=mixed&shadow=ascii&tagline=%28click%29">
+    <img alt="socials site: (click)" src="https://ascii.rest/banner/socials%20site.svg?color=f97316,f778ba&speed=fast&font=mixed&shadow=ascii&tagline=%28click%29">
   </picture>
 </a>
 
