@@ -3,61 +3,36 @@
 <head>
     <title>kvbx · socials</title>
     <meta charset="UTF-8">
-    <link rel="icon" type="image/png" href="icons/icon_resized.png">
+    <link rel="icon" type="image/x-icon" href="icons/icon_resized.png">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="linki do socialmediow">
-   <script type="module" src="https://ascii.rest/ascii.js"></script> <!--NIE RUSZAC BO TŁO ZROBI PAPA -->
-    <style>
-        html,body,div,span,applet,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,a,abbr,acronym,address,big,cite,code,del,dfn,em,img,ins,kbd,q,s,samp,small,strike,strong,sub,sup,tt,var,b,u,i,center,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td,article,aside,canvas,details,embed,figure,figcaption,footer,header,hgroup,menu,nav,output,ruby,section,summary,time,mark,audio,video{margin:0;padding:0;border:0;font-size:100%;font:inherit;vertical-align:baseline;}article,aside,details,figcaption,figure,footer,header,hgroup,menu,nav,section{display:block;}body{line-height:1;}ol,ul{list-style:none;}blockquote,q{quotes:none;}blockquote::before,blockquote::after,q::before,q::after{content:'';content:none;}table{border-collapse:collapse;border-spacing:0;}body{-webkit-text-size-adjust:none}mark{background-color:transparent;color:inherit}input::-moz-focus-inner{border:0;padding:0}input[type="text"],input[type="email"],select,textarea{-moz-appearance:none;-webkit-appearance:none;-ms-appearance:none;appearance:none}*, *::before, *::after {box-sizing: border-box;}
-        body {line-height: 1.0;min-height: var(--viewport-height);min-width: 320px;overflow-x: hidden;word-wrap: break-word;background-color: #0A0A0A;}
-        :root {--background-height: 100vh;--site-language-alignment: left;--site-language-direction: ltr;--site-language-flex-alignment: flex-start;--site-language-indent-left: 1;--site-language-indent-right: 0;--site-language-margin-left: 0;--site-language-margin-right: auto;--viewport-height: 100vh;}
-        html {font-size: 18pt;}u {text-decoration: underline;}strong {color: inherit;font-weight: bolder;}em {font-style: italic;}code {background-color: rgba(144,144,144,0.25);border-radius: 0.25em;font-family: 'Lucida Console', 'Courier New', monospace;font-size: 0.9em;font-weight: normal;letter-spacing: 0;margin: 0 0.25em;padding: 0.25em 0.5em;text-indent: 0;}mark {background-color: rgba(144,144,144,0.25);}spoiler-text {-webkit-text-stroke: 0;background-color: rgba(32,32,32,0.75);text-shadow: none;text-stroke: 0;color: transparent;cursor: pointer;transition: color 0.1s ease-in-out;}spoiler-text.active {color: #FFFFFF;cursor: text;}s {text-decoration: line-through;}sub {font-size: smaller;vertical-align: sub;}sup {font-size: smaller;vertical-align: super;}a {color: inherit;text-decoration: underline;transition: color 0.25s ease;}a[onclick]:not([href]) {cursor: pointer;}unloaded-script {display: none;}
-       
-        .ascii-bg {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100vw;
-            height: 100vh;
-            z-index: 0;
-            opacity: 0.2;
-            pointer-events: none;
-            overflow: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .ascii-bg ascii-art {
-            width: 100%;
-            height: 100%;
-            display: block;
-        }
-
-        .site-wrapper {-webkit-overflow-scrolling: touch;align-items: center;display: flex;flex-direction: column;justify-content: center;min-height: var(--viewport-height);overflow: hidden;position: relative;z-index: 2;}.site-main {--alignment: left;--flex-alignment: flex-start;--indent-left: 1;--indent-right: 0;--margin-left: 0;--margin-right: auto;--border-radius-tl: 0;--border-radius-tr: 0;--border-radius-br: 0;--border-radius-bl: 0;align-items: center;display: flex;flex-grow: 0;flex-shrink: 0;justify-content: center;max-width: 100%;position: relative;text-align: var(--alignment);z-index: 1;transition: opacity 0.25s ease 0s,filter 0.25s ease 0s;}.site-main > .inner {--padding-horizontal: 3rem;--padding-vertical: 3rem;--spacing: 1.5rem;--width: 40rem;border-radius: var(--border-radius-tl) var(--border-radius-tr) var(--border-radius-br) var(--border-radius-bl);max-width: 100%;position: relative;width: var(--width);z-index: 1;padding: var(--padding-vertical) var(--padding-horizontal);}.site-main > .inner > * {margin-top: var(--spacing);margin-bottom: var(--spacing);}.site-main > .inner > :first-child {margin-top: 0 !important;}.site-main > .inner > :last-child {margin-bottom: 0 !important;}.site-main > .inner > .full {margin-left: calc(var(--padding-horizontal) * -1);max-width: calc(100% + calc(var(--padding-horizontal) * 2) + 0.4725px);width: calc(100% + calc(var(--padding-horizontal) * 2) + 0.4725px);}.site-main > .inner > .full:first-child {border-top-left-radius: inherit;border-top-right-radius: inherit;margin-top: calc(var(--padding-vertical) * -1) !important;}.site-main > .inner > .full:last-child {border-bottom-left-radius: inherit;border-bottom-right-radius: inherit;margin-bottom: calc(var(--padding-vertical) * -1) !important;}.site-main > .inner > .full.screen {border-radius: 0 !important;max-width: 100vw;position: relative;width: 100vw;left: 50%;margin-left: -50vw;right: auto;}body.is-loading .site-main {filter: blur(0.0625rem);opacity: 0;}body #loader {background-position: center;background-repeat: no-repeat;background-size: contain;content: '';display: block;height: 6.75rem;left: calc(50% - 3.375rem);opacity: 0;pointer-events: none;position: fixed;top: calc(50% - 3.375rem);transition: opacity 1s ease, visibility 1s;visibility: hidden;width: 6.75rem;z-index: 100000;}body.with-loader #loader {background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iOTZweCIgaGVpZ2h0PSI5NnB4IiB2aWV3Qm94PSIwIDAgOTYgOTYiIHpvb21BbmRQYW49ImRpc2FibGUiPjxzdHlsZT5jaXJjbGUgeyBmaWxsOiB0cmFuc3BhcmVudDsgc3Ryb2tlOiAjODA4MDgwODA7IHN0cm9rZS13aWR0aDogMnB4OyB9PC9zdHlsZT48ZGVmcz48Y2xpcFBhdGggaWQ9ImNvcm5lciI+PHBvbHlnb24gcG9pbnRzPSIwLDAgNDgsMCA0OCw0OCA5Niw0OCA5Niw5NiAwLDk2IiAvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGNsaXAtcGF0aD0idXJsKCNjb3JuZXIpIj48Y2lyY2xlIGN4PSI0OCIgY3k9IjQ4IiByPSIzMiIgdmVjdG9yLWVmZmVjdD0ibm9uLXNjYWxpbmctc3Ryb2tlIiAvPjxhbmltYXRlVHJhbnNmb3JtIGF0dHJpYnV0ZU5hbWU9InRyYW5zZm9ybSIgYXR0cmlidXRlVHlwZT0iWE1MIiB0eXBlPSJyb3RhdGUiIGZyb209IjAgNDggNDgiIHRvPSIzNjAgNDggNDgiIGR1cj0iMXMiIHJlcGVhdER1cj0iaW5kZWZpbml0ZSIgLz48L2c+PC9zdmc+');opacity: 1;transform: scale(1.0);visibility: visible;}body.is-loading {pointer-events: none;}body.is-playing.with-loader #loader {opacity: 0;transform: scale(0.5);transition: opacity 0.25s ease, transform 0.75s ease, visibility 0.25s;visibility: hidden;}body.is-instant .site-main, body.is-instant .site-main > .inner > *,body.is-instant .site-main > .inner > section > * {transition: none !important;}body.is-instant::after {display: none !important;transition: none !important;}.text-component {direction: var(--site-language-direction);position: relative;}.text-component span.p {display: block;position: relative;}.text-component span[style], .text-component strong, .text-component a, .text-component code, .text-component mark, .text-component spoiler-text {-webkit-text-fill-color: currentcolor;}
-        
-        .text-component.instance-2 {text-align: center;color: #808080;font-family: 'Sawarabi Gothic', sans-serif;font-size: 2.875em;line-height: 1.5;font-weight: 400;}
-        
-        .text-component.instance-2 a {text-decoration: underline;}.text-component.instance-2 a:hover {text-decoration: none;}.text-component.instance-2 span.p:nth-child(n + 2) {margin-top: 1rem;}.text-component.instance-1 {text-align: left;color: #FFFFFF;font-family: 'Cormorant Garamond', serif;font-size: 1.625em;line-height: 1.5;font-weight: 500;text-shadow: 0rem 0rem 0rem transparent;}.text-component.instance-1 a {text-decoration: underline;}.text-component.instance-1 a:hover {text-decoration: none;}.text-component.instance-1 span.p:nth-child(n + 2) {margin-top: 1rem;}.links-component {display: flex;justify-content: var(--flex-alignment);letter-spacing: 0;line-height: 1.5;padding: 0;}.links-component > li {position: relative;text-align: var(--alignment);}.links-component > li > a {direction: var(--site-language-direction);display: block;}.links-component.instance-1 {gap: 0.625rem;flex-direction: column;flex-wrap: nowrap;text-transform: lowercase;font-family: 'Roboto Mono', monospace;font-size: 0.875em;font-weight: 400;}.links-component.instance-1 > li > a {color: #FFFFFF;text-decoration: underline;}.links-component.instance-1 > li > a:hover {text-decoration: none;}@media (max-width: 1920px) {}@media (max-width: 1680px) {html {font-size: 13pt;}}@media (max-width: 1280px) {html {font-size: 13pt;}}@media (max-width: 1024px) {}@media (max-width: 980px) {html {font-size: 11pt;}}@media (max-width: 736px) {html {font-size: 11pt;}.site-main > .inner {--padding-horizontal: 2rem;--padding-vertical: 3rem;--spacing: 1.5rem;}.text-component.instance-2 {letter-spacing: 0rem;width: 100%;font-size: 2.875em;line-height: 1.5;}.text-component.instance-1 {letter-spacing: 0rem;width: 100%;font-size: 1.625em;line-height: 1.5;}.links-component.instance-1 {gap: 0.625rem;font-size: 0.875em;}}@media (max-width: 480px) {.site-main > .inner {--spacing: 1.3125rem;}}@media (max-width: 360px) {.site-main > .inner {--padding-horizontal: 1.5rem;--padding-vertical: 2.25rem;--spacing: 1.125rem;}.text-component.instance-2 {font-size: 2em;}.text-component.instance-1 {font-size: 1.5em;}.links-component.instance-1 {gap: 0.46875rem;font-size: 0.875em;}}
-    
-    </style>
-    <noscript><style>body {overflow: auto !important;}.site-main {opacity: 1.0 !important;transform: none !important;transition: none !important;filter: none !important;}</style></noscript>  
+    <script type="module" src="https://ascii.rest/ascii.js"></script> <!--NIE RUSZAC BO TŁO ZROBI PAPA -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
-    <body>
-        <div class="ascii-bg"> 
-            <ascii-art piece="planet-scale"></ascii-art>   <!-- zmiana tła https://ascii.rest  -->
-        </div>
-        <div class="site-wrapper">
-            <div class="site-main">
-                <div class="inner">
-                    <h1 id="text02" class="text-component instance-2">✧</h1>        
-                    <p id="text01" class="text-component instance-1">KVBX</p>
-                    <ul id="links01" class="links-component instance-1">
-                        <li class="n01"><a href="https://www.twitch.tv/xkvbxx" target="_blank">twitch</a></li>
-                        <li class="n02"><a href="https://www.instagram.com/xkvbx/" target="_blank">instagram</a></li>
-                        <li class="n03"><a href="https://twitter.com/_kvbx" target="_blank">twitter</a></li>
+<body>
+    <div class="ascii-bg">
+        <ascii-art piece="planet-scale"></ascii-art> <!-- zmiana tła https://ascii.rest -->
+    </div>
+    <div class="site-wrapper">
+        <div class="site-main">
+            <div class="inner">
+                <h1 id="text02" class="header">⚕</h1>
+                <p id="text01" class="text-1">kvbx</p>
+                <!-- przyciski -->
+                <ul id="links01" class="links-component instance-1"></ul>
+                <noscript> <!--bez javascript-->
+                    <ul class="links-component instance-1">
+                        <li><a href="https://www.twitch.tv/xkvbxx" target="_blank" rel="noopener noreferrer">twitch</a></li>
+                        <li><a href="https://www.instagram.com/xkvbx/" target="_blank" rel="noopener noreferrer">instagram</a></li>
+                        <li><a href="https://twitter.com/_kvbx" target="_blank" rel="noopener noreferrer">twitter</a></li>
                     </ul>
-                </div>
+                </noscript>
             </div>
         </div>
-    </body>
+    </div>
+    <footer class="site-footer">
+          <p>&diams; Jakub D. 2026 · ascii art credits: ascii.rest</p>
+    </footer>
+</body>
 </html>
