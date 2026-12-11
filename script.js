@@ -1,8 +1,8 @@
 // zmiana linku,ikonki //
 const links = [
-    { label: ' twitch',    url: 'https://www.twitch.tv/xkvbxx',      icon: 'twitch.png' },
-    { label: ' instagram', url: 'https://www.instagram.com/xkvbx/', icon: 'instagram.png' },
-    { label: ' twitter',   url: 'https://twitter.com/_kvbx',        icon: 'twitter.png' },
+    { label: ' twitch',    url: 'https://www.twitch.tv/xkvbxx',      icon: 'icons/twitch.png' },
+    { label: ' instagram', url: 'https://www.instagram.com/xkvbx/', icon: 'icons/instagram.png' },
+    { label: ' twitter',   url: 'https://twitter.com/_kvbx',        icon: '/iconstwitter.png' },
 ];
 
 const list = document.getElementById('links01');
