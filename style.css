@@ -1,0 +1,183 @@
+/* ---------- Base ---------- */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 18pt;
+    -webkit-text-size-adjust: none;
+    text-size-adjust: none;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    overflow-x: hidden;
+    overflow-wrap: break-word;
+    background-color: #0A0A0A;
+}
+
+ul { list-style: none; }
+
+a { color: inherit; }
+
+/* ---------- ASCII background ---------- */
+.ascii-bg {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    opacity: 0.2;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.ascii-bg ascii-art {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* ---------- Layout ---------- */
+.site-wrapper {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.site-main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    text-align: left;
+}
+
+.site-footer {
+    position: fixed;
+    left: 1rem;
+    bottom: 1rem;
+    z-index: 3;
+    color: rgba(255, 255, 255, 0.6);
+    font-family: 'Roboto Mono', monospace;
+    font-size: 0.5rem;
+    letter-spacing: 0.08em;
+}
+
+.inner {
+    --pad-x: 3rem;
+    --pad-y: 3rem;
+    --gap: 1.5rem;
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap);
+    width: 40rem;
+    max-width: 100%;
+    padding: var(--pad-y) var(--pad-x);
+}
+
+/* ---------- Tekst ---------- */
+.header {
+    color: #3b3b3b;
+    font-family: 'Sawarabi Gothic', sans-serif;
+    font-size: 2.875em;
+    font-weight: 400;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.text-1 {
+    color: #FFFFFF;
+    font-family: 'Iosevka Charon Mono', monospace;
+    font-size: 1.625em;
+    font-weight: 500;
+    font-style: normal;
+    line-height: 1.5;
+}
+
+/* ---------- Linki ---------- */
+.links-component.instance-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.625rem;
+    color: #FFFFFF;
+    font-family: 'Roboto Mono', monospace;
+    font-size: 0.875em;
+    font-weight: 400;
+    line-height: 1.5;
+    text-transform: lowercase;
+}
+
+/* <noscript> fallback links */
+.links-component a { display: block; }
+.links-component a:hover { text-decoration: none; }
+
+.link-button {
+    display: block;
+    min-width: 9rem;
+    padding: 0.6em 1em;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 0.4rem;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    text-transform: inherit;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease;
+}
+
+.link-icon {
+    flex-shrink: 0;
+    width: 1.15em;
+    height: 1.15em;
+}
+
+.link-button:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.7);
+}
+
+.link-button:active { transform: scale(0.98); }
+
+.link-button:focus-visible {
+    outline: 2px solid #FFFFFF;
+    outline-offset: 2px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1680px) {
+    html { font-size: 13pt; }
+}
+
+@media (max-width: 980px) {
+    html { font-size: 11pt; }
+}
+
+@media (max-width: 736px) {
+    .inner { --pad-x: 2rem; }
+}
+
+@media (max-width: 480px) {
+    .inner { --gap: 1.3125rem; }
+}
+
+@media (max-width: 360px) {
+    .inner {
+        --pad-x: 1.5rem;
+        --pad-y: 2.25rem;
+        --gap: 1.125rem;
+    }
+
+    .text-component.instance-2 { font-size: 2em; }
+    .text-component.instance-1 { font-size: 1.5em; }
+    .links-component.instance-1 { gap: 0.46875rem; }
+}
